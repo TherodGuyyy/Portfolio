@@ -7,14 +7,16 @@
 @font-face { font-family: "Fira Sans"; src: url("fonts/fira-sans-600.woff") format("woff"); font-weight: 600; font-display: swap; }
 
 :root {
-  --bg: #F3F6FB;          /* page */
-  --surface: #FFFFFF;     /* raised panels */
-  --text: #101C2E;        /* 15.8:1 on bg */
-  --text-muted: #4B5A70;  /* 6.5:1 on bg */
-  --line: #CBD5E4;        /* table rules only */
-  --accent: #2646D1;      /* 6.7:1 on bg, 7.3:1 on surface */
+  --bg: #DDE7F6;          /* page: soft ice blue */
+  --bg-soft: #EAF0FA;     /* lighter section */
+  --band: #C8DAF1;        /* deeper blue sections */
+  --surface: #F8FAFE;     /* raised panels, cool white */
+  --text: #101C2E;        /* 13.7:1 on bg, 12.0:1 on band */
+  --text-muted: #3E4D64;  /* 6.9:1 on bg, 6.0:1 on band */
+  --line: #9FB3D1;        /* table rules only */
+  --accent: #2646D1;      /* 5.9:1 on bg, 5.1:1 on band, 7.0:1 on surface */
   --on-accent: #FFFFFF;
-  --mark: #DCE6FF;        /* highlight: text 13.7:1 */
+  --mark: #AFC6F7;        /* highlight: text 10.1:1 */
   --ink: #0E1A2B;         /* dark bands */
   --ink-text: #E8EEF8;    /* 15.0:1 on ink */
   --ink-muted: #A9B7CC;   /* 8.6:1 on ink */
@@ -54,7 +56,7 @@ mark { background: var(--mark); color: var(--text); padding: .05em .25em; border
 .wordmark { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; color: var(--text); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
 nav { display: flex; flex-wrap: wrap; gap: 0 var(--s2); }
 nav a { color: var(--text); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; padding-inline: var(--s3); border-radius: var(--radius); transition: background-color 150ms ease; }
-nav a:hover { background: var(--mark); }
+nav a:hover { background: var(--band); }
 nav a[aria-current="true"] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .35em; }
 
 /* Buttons and links */
@@ -86,8 +88,8 @@ td:last-child, thead th:last-child { padding-right: 0; }
 .tag.ready::before { background: transparent; border: 2px solid currentColor; box-sizing: border-box; }
 
 /* Work */
-.work { background: var(--surface); padding-block: var(--s16) var(--s24); }
-.project { background: var(--bg); border-radius: var(--radius); padding: var(--s6); }
+.work { background: var(--band); padding-block: var(--s16) var(--s24); }
+.project { background: var(--surface); border-radius: var(--radius); padding: var(--s6); }
 .project h3 { margin-bottom: var(--s3); }
 .project p { margin-bottom: var(--s4); }
 .feature { display: grid; gap: var(--s6); padding: var(--s6); margin-bottom: var(--s6); }
@@ -108,7 +110,7 @@ td:last-child, thead th:last-child { padding-right: 0; }
 .timeline p:last-child { margin-bottom: 0; color: var(--text-muted); }
 
 /* Skills */
-.skills { background: var(--surface); padding-block: var(--s16); }
+.skills { background: var(--band); padding-block: var(--s16); }
 .skill-grid { display: grid; gap: var(--s8) var(--s12); }
 .skill-grid h3 { font-size: 1.05rem; margin-bottom: var(--s2); }
 .skill-grid p { margin: 0; color: var(--text-muted); }
@@ -217,7 +219,7 @@ td:last-child, thead th:last-child { padding-right: 0; }
 }
 
 /* ---------- Services section and a bigger hero ---------- */
-.services { padding-block: var(--s16) var(--s24); background: var(--bg); }
+.services { padding-block: var(--s16) var(--s24); background: var(--bg-soft); }
 .services .lead { margin-bottom: var(--s8); }
 .services .ledger { padding: var(--s4); }
 .hero h1 { max-width: 14ch; }
