@@ -41,10 +41,34 @@
     <p class="actions"><a class="button" href="#work">Read the case studies</a> <a class="text-link" href="#cv">Choose a CV</a></p>
     <p class="status">Open to remote roles.</p>
   </div>
-  <div class="ledger" aria-labelledby="ledger-title">
-    <h2 id="ledger-title">What my newest project talks to</h2>
-    <p class="ledger-note">Ajar, a remote job finder. Each service has its own rules, so each call has its own behaviour.</p>
-    <table>
+  <div class="sim-panel" aria-labelledby="sim-title">
+    <h2 id="sim-title">Break it and watch</h2>
+    <p class="sim-note">A simulation of Ajar's rules with example numbers. Press a service to make it fail.</p>
+    <div class="sim" id="sim">
+      <div class="sim-sources">
+        <div class="sim-row" data-source="boards" data-jobs="24" data-age="15 minutes"><button type="button" class="src" aria-pressed="false"><span class="src-name">Company boards</span><span class="src-state">Working</span></button><div class="lane"><span class="packet"></span></div></div>
+        <div class="sim-row" data-source="remotive" data-jobs="31" data-age="5 hours"><button type="button" class="src" aria-pressed="false"><span class="src-name">Remotive</span><span class="src-state">Working</span></button><div class="lane"><span class="packet"></span></div></div>
+        <div class="sim-row" data-source="jobicy" data-jobs="18" data-age="40 minutes"><button type="button" class="src" aria-pressed="false"><span class="src-name">Jobicy</span><span class="src-state">Working</span></button><div class="lane"><span class="packet"></span></div></div>
+        <div class="sim-row" data-source="remoteok" data-jobs="22" data-age="3 hours"><button type="button" class="src" aria-pressed="false"><span class="src-name">RemoteOK</span><span class="src-state">Working</span></button><div class="lane"><span class="packet"></span></div></div>
+        <div class="sim-row" data-source="opentrain" data-jobs="9" data-age="10 minutes"><button type="button" class="src" aria-pressed="false"><span class="src-name">OpenTrain</span><span class="src-state">Working</span></button><div class="lane"><span class="packet"></span></div></div>
+      </div>
+      <div class="sim-pipe">
+        <div class="stage" data-stage="collect"><b>Collector</b><span>Retries, backs off, checks every record</span></div>
+        <div class="stage" data-stage="rules"><b>Rules</b><span>Too old, risky or repeated adverts are dropped</span></div>
+        <div class="stage" data-stage="site"><b>Website</b><span class="site-line">Waiting for the first round</span></div>
+      </div>
+    </div>
+    <p id="sim-status" class="sim-status" role="status"></p>
+    <p class="sim-actions"><button type="button" id="sim-run" class="button light">Send a new round</button> <button type="button" id="sim-bad" class="button ghost">Send bad data</button> <button type="button" id="sim-reset" class="button ghost">Start again</button></p>
+  </div>
+</section>
+
+<section id="services" class="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <h2 id="services-title">What Ajar talks to</h2>
+    <p class="lead">Each service has its own rules, so each call has its own behaviour.</p>
+    <div class="ledger">
+<table>
       <thead><tr><th scope="col">Service</th><th scope="col">What the code does</th><th scope="col">Status</th></tr></thead>
       <tbody>
         <tr><th scope="row">Greenhouse and Ashby boards</th><td>Reads open roles over HTTP every 15 minutes</td><td><span class="tag live">Live</span></td></tr>
@@ -54,6 +78,7 @@
         <tr><th scope="row">Brevo</th><td>Sends alert emails, capped at 250 a day</td><td><span class="tag ready">Built and tested, not switched on</span></td></tr>
       </tbody>
     </table>
+    </div>
   </div>
 </section>
 
