@@ -7,27 +7,27 @@
 @font-face { font-family: "Fira Sans"; src: url("fonts/fira-sans-600.woff") format("woff"); font-weight: 600; font-display: swap; }
 
 :root {
-  --bg: #DDE7F6;          /* page: soft ice blue */
-  --bg-soft: #EAF0FA;     /* lighter section */
-  --band: #C8DAF1;        /* deeper blue sections */
-  --surface: #F8FAFE;     /* raised panels, cool white */
-  --text: #101C2E;        /* 13.7:1 on bg, 12.0:1 on band */
-  --text-muted: #3E4D64;  /* 6.9:1 on bg, 6.0:1 on band */
-  --line: #9FB3D1;        /* table rules only */
-  --accent: #2646D1;      /* 5.9:1 on bg, 5.1:1 on band, 7.0:1 on surface */
+  --bg: #E9E7F3;          /* page: soft lilac */
+  --bg-soft: #F1F0F8;     /* lighter section */
+  --band: #D8D4EA;        /* deeper lilac sections */
+  --surface: #FAF9FD;     /* raised panels, cool white */
+  --text: #1B1A33;        /* 13.7:1 on bg, 12.0:1 on band */
+  --text-muted: #4A4868;  /* 6.9:1 on bg, 6.0:1 on band */
+  --line: #B1AACF;        /* table rules only */
+  --accent: #4338A8;      /* 5.9:1 on bg, 5.1:1 on band, 7.0:1 on surface */
   --on-accent: #FFFFFF;
-  --mark: #AFC6F7;        /* highlight: text 10.1:1 */
-  --ink: #0E1A2B;         /* dark bands */
-  --ink-2: #162844;       /* nodes on dark */
-  --ink-3: #223A5E;       /* active nodes on dark */
-  --ink-line: #6F86A8;    /* lines on dark, 4.7:1 */
-  --packet: #A9C4FF;
-  --accent-strong: #1D38A8;
+  --mark: #C3BBEA;        /* highlight: text 10.1:1 */
+  --ink: #1B1A33;         /* dark bands */
+  --ink-2: #2A2850;       /* nodes on dark */
+  --ink-3: #3A376B;       /* active nodes on dark */
+  --ink-line: #8F88C9;    /* lines on dark, 4.7:1 */
+  --packet: #C3BBEA;
+  --accent-strong: #32298A;
   --hero-bg: var(--bg);
   --hero-text: var(--text);
   --hero-muted: var(--text-muted);
-  --ink-text: #E8EEF8;    /* 15.0:1 on ink */
-  --ink-muted: #A9B7CC;   /* 8.6:1 on ink */
+  --ink-text: #EEEDF8;    /* 15.0:1 on ink */
+  --ink-muted: #B6B3D4;   /* 8.6:1 on ink */
   --live: #0B6B4D;        /* 6.5:1 on surface */
   --ready: #4A3F00;
   --font-display: "Bitter", Georgia, "Times New Roman", serif;
